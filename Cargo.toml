@@ -4,3 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+cgmath = "0.18.0"
+copypasta = "0.10.2"
+nom = "8.0.0"
+num = "0.4.3"
+permutohedron = "0.2.4"
+rand = "0.10.4"
+rayon = "1.12.0"
+regex = "1.13.2"
+sscanf = "0.5.0"
