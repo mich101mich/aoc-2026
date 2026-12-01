@@ -1,5 +1,3 @@
-use std::cmp::Reverse;
-
 #[allow(unused_imports)]
 use crate::utils::*;
 
@@ -8,15 +6,20 @@ pub fn run() {
     let input = include_str!("../input/current.txt");
     // let input = "";
 
-    let mut counts: HashMap<isize, i32> = HashMap::new();
-    for id in input.lines().map(parse) {
-        *counts.entry(id).or_default() += 1;
-    }
+    // let mut grid = _grid(input);
 
-    let mut counts = counts.into_iter().to_vec();
-    counts.sort_by_key(|c| Reverse(c.1));
-
-    let result: isize = counts.into_iter().take(3).map(|(id, _)| id).product();
+    let result = input
+        //.lines()
+        //.chars()
+        //.map(parse)
+        //.map(|l| sscanf!(l, "").unwrap())
+        //.map(|()|)
+        //.filter(|()|)
+        //.to_vec()
+        //.sum::<isize>()
+        //.inspect(|x| pv!(x))
+        //.count()
+        ;
 
     result!(result);
 }

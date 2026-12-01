@@ -73,7 +73,7 @@ EOF
 fi
 
 git -C src/utils add .
-git -C src/utils commit -m "Changes for $(basename "$(dirname "$0")") day ${day} part ${part}" || :
+git -C src/utils commit -m "Changes for $(basename "$(pwd)") day ${day} part ${part}" || :
 
 git add .
 git commit -m "Added day ${day} part ${part}"
