@@ -8,18 +8,20 @@ pub fn run() {
 
     // let mut grid = _grid(input);
 
-    let result = input
-        //.lines()
-        //.chars()
-        //.map(parse)
-        //.map(|l| sscanf!(l, "").unwrap())
-        //.map(|()|)
-        //.filter(|()|)
-        //.to_vec()
-        //.sum::<isize>()
-        //.inspect(|x| pv!(x))
-        //.count()
-        ;
+    let path = b"roygbv";
+    let pos_of = path.iter().enumerate().map(|(i, c)| (*c, i)).to_map();
 
-    result!(result);
+    let mut pos = pos_of[&b'r'];
+    let mut traveled = 0;
+    for next in input.as_bytes() {
+        let next_pos = pos_of[next];
+        if next_pos > pos {
+            traveled += next_pos - pos;
+        } else {
+            traveled += (next_pos + 6) - pos;
+        }
+        pos = next_pos;
+    }
+
+    result!(traveled);
 }
