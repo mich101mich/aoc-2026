@@ -6,21 +6,20 @@ pub fn run() {
     let input = include_str!("../input/current.txt");
     // let input = "";
 
-    let grid = hashtag_grid(input);
-    let (w, h) = grid.size();
+    // let mut grid = _grid(input);
 
-    let mut result = 0;
-    for pos in grid.pos_iter() {
-        let max_width = (h - pos.y).min(w - pos.x);
-        for w in 1..max_width {
-            if grid[p2(pos.x + w, pos.y)]
-                && grid[p2(pos.x, pos.y + w)]
-                && grid[p2(pos.x + w, pos.y + w)]
-            {
-                result += 1;
-            }
-        }
-    }
+    let result = input
+        //.lines()
+        //.chars()
+        //.map(parse)
+        //.map(|l| sscanf!(l, "").unwrap())
+        //.map(|()|)
+        //.filter(|()|)
+        //.to_vec()
+        //.sum::<isize>()
+        //.inspect(|x| pv!(x))
+        //.count()
+        ;
 
     result!(result);
 }
