@@ -6,26 +6,20 @@ pub fn run() {
     let input = include_str!("../input/current.txt");
     // let input = "";
 
-    let groups = input.split("\n\n").map(byte_grid).to_vec();
+    // let mut grid = _grid(input);
 
-    let result = groups
-        .iter()
-        .map(|group| {
-            let robots = group.find_all(b'@');
-            let shelters = group.find_all(b'S').to_vec();
-
-            robots
-                .map(|r| {
-                    group
-                        .dijkstra(r, &shelters, |c| *c != b'#')
-                        .values()
-                        .map(|path| path.cost)
-                        .next_if_last()
-                        .unwrap()
-                })
-                .sum::<usize>()
-        })
-        .product::<usize>();
+    let result = input
+        //.lines()
+        //.chars()
+        //.map(parse)
+        //.map(|l| sscanf!(l, "").unwrap())
+        //.map(|()|)
+        //.filter(|()|)
+        //.to_vec()
+        //.sum::<isize>()
+        //.inspect(|x| pv!(x))
+        //.count()
+        ;
 
     result!(result);
 }
